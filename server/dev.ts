@@ -10,7 +10,7 @@ const app = express();
 
 // CORS configuration
 const allowedOrigins = [
-  'http://localhost:5001',
+  'http://localhost:3000',
   'https://orbitassistant.com',
   /^https:\/\/.*\.orbitassistant\.com$/,
   /^https:\/\/orbit-web-.*\.vercel\.app$/,
@@ -93,7 +93,7 @@ app.use((req: express.Request, res: express.Response, next: express.NextFunction
     console.error("Failed to initialize Vite dev environment:", e);
   }
 
-  const port = process.env.PORT || 5001;
+  const port = process.env.PORT || 3000;
   server.listen({
     port,
     host: "0.0.0.0",
